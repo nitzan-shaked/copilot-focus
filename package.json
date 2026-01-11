@@ -6,6 +6,15 @@
   "engines": {
     "vscode": "^1.108.0"
   },
+  "license": "MIT",
+  "author": {
+    "name": "Nitzan Shaked",
+    "email": "nitzan.shaked@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOURNAME/copilot-focus-audio-gate"
+  },
   "categories": ["Other"],
   "keywords": ["copilot", "chat", "agent", "audio", "focus", "notification", "accessibility"],
   "activationEvents": [
